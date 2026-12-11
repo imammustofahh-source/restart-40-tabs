@@ -14,6 +14,7 @@ ENTRY = (
 )
 
 assert len(ENTRY) <= 199, len(ENTRY)
+assert "\n" not in ENTRY  # one popup line, no paragraphs
 
 out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 out.mkdir(parents=True, exist_ok=True)
